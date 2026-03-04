@@ -1,0 +1,235 @@
+:root {
+    --primary: #440D0F;
+    --secondary: #603A40;
+    --accent: #AF9BB6;
+    --dark: #191716;
+    --light: #ffffff;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--dark), var(--primary));
+    color: var(--light);
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(25, 23, 22, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+nav > ul > li {
+    font-weight: 600;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: var(--accent);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.subtitle {
+    margin: 1rem 0;
+    max-width: 600px;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: var(--accent);
+    color: black;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* ================= CONTAINERS ================= */
+
+.container {
+    padding: 6rem 1.5rem;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-aside {
+    background: rgba(255,255,255,0.05);
+    padding: 1rem;
+    border-left: 4px solid var(--accent);
+}
+
+/* ================= SKILLS ================= */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.skill {
+    background: white;
+    color: black;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.skill:nth-child(odd) {
+    background: var(--accent);
+}
+
+.skill:hover {
+    transform: scale(1.1);
+}
+
+/* ================= PROJECTS ================= */
+
+#projects { /* selector id */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card {
+    flex: 1 1 100%;
+    background: var(--secondary);
+    padding: 1rem;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.4);
+    z-index: 5;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: var(--dark);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer a[href^="https"] {
+    color: var(--accent);
+}
+
+.footer .col:first-child {
+    font-style: italic;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (min-width: 768px) {
+
+    .about {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .card {
+        flex: 1 1 calc(50% - 2rem);
+    }
+
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .card {
+        flex: 1 1 calc(33% - 2rem);
+    }
+
+    body {
+        font-size: 1.1rem;
+    }
+}
+
+@media (min-width: 1440px) {
+
+    main {
+        max-width: 1200px;
+        margin: auto;
+    }
+}
