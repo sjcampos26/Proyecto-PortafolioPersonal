@@ -212,6 +212,25 @@ h2 {
     font-weight: bold;
 }
 
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card figure {
+    margin-bottom: 1rem;
+}
+
+.card figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+}
+
 /* ================= FOOTER ================= */
 
 .footer {
